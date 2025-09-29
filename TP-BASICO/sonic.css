@@ -1,0 +1,115 @@
+img {
+
+    border: 8px solid #2592db;
+    border-radius: 80px;
+
+}
+
+h1 {
+    text-align: center;
+
+    background-color: #000;
+    color: #FFFFFF;
+    padding: 30px;
+    box-shadow: 5px -5px 5px 0px #4998FF;
+    border-radius: 80px;
+}
+
+/*ENCABEZADO*/
+/*Selector por etiqueta*/
+header {
+    border-bottom: 2px solid blue;
+    text-align: center;
+    border-radius: 80px;
+    margin-bottom: 30px;
+}
+/*Main*/
+main {
+width: 700px; /* defino el ancho del main en px*/
+margin: 0 auto;/* margin son los margenes, 0 es aplicado al top y al botton auto es automatico (ajuste) al left y right */
+border: 2px solid #000;
+border-radius: 4px;
+box-shadow: 5px -5px 5px 0px #4998FF;
+padding: 10px;
+
+}
+/*Selector por descendencia */
+main ul {
+    list-style:none;
+    border: 2px solid #000;
+    border-radius: 5px;
+    background-color: #ccc;
+
+}
+main ul li {
+    border-bottom: 1px solid #000;
+    padding: 8px;
+}
+/*Selector por descendencia */
+main ul li span {
+    font-weight: 900;
+
+}
+
+
+h2 {
+    text-align: center;
+
+    background-color: #000;
+    color: #FFFFFF;
+    border-radius: 80px;
+    font-style: italic;
+}
+h3 {
+    text-align: center;
+
+    background-color: #000;
+    color: #FFFFFF;
+    border-radius: 80px;
+}
+.btn {
+    border: 2px solid #3498db;
+    border-radius: 5px;
+    font-weight: 700;
+    padding: 5px;
+
+}
+
+/*FORMULARIO*/
+input[type="text"],
+input[type="password"],
+input[type="email"],
+select,
+textarea {
+    width: 98%; /* width es ancho*/
+    border: 2px solid #a3a3a3;
+    border-radius: 6px;
+    padding: 5px;
+}
+/* selector por clases*/
+.contenedor-btn {
+    border-top: 2px dashed #808080;/* dashed hace una linea no continua*/
+    padding-top: 20px;
+}
+
+
+
+/*# es el signo para seleccionar un ID*/
+#btn-contacto {
+    color: #FFFFFF;
+    background-color: #0F97FF;
+
+
+}
+
+#btn-portafolio {
+    color: #FFFFFF;
+    background-color: #FF0700;
+
+}
+p {
+    text-align: center;
+}
+body {
+    font-family: "EB Garamond", serif;
+}

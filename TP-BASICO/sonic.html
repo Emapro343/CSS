@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic</title>
+    <link rel="stylesheet" href="sonic.css"><!--Este link esta conectado con mi CSS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com"><!--Estos links son de google fonts-->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header><!--Encabezado principal, tiene un divisor que contiene una imagen, tiene un titulo principal y un subtitulo-->
+        <div>
+            <img src="./assets/sonic.jpg" width="300" alt="sonic">
+        </div>
+        <h1>Sonic</h1>
+        <h2>Videojuego</h2>
+    </header>
+    <main>
+        <section><!--Primer seccion que contiene un titulo con un parrafo y una lista desordenada-->
+            <h3>Acerca de Sonic</h3>
+            <p>Sonic el erizo es la mascota y protagonista de la franquicia de videojuegos de Sega. Es un erizo azul
+                antropomórfico, conocido por su velocidad supersónica y su habilidad para correr a esa velocidad. Fue
+                creado
+                en 1991 y apareció por primera vez en el videojuego Sonic the Hedgehog.
+            </p>
+            <ul>
+                <li><span>Correo:
+                    </span>
+
+                    sonic10@gmail.com
+
+                </li>
+
+
+                <li><span>Dirección:
+                    </span>
+
+                    Japones
+
+                </li>
+
+
+                <li><span>Experiencia:
+                    </span>
+
+                    15 años
+
+                </li>
+            </ul>
+        </section>
+
+        <section><!--Segunda seccion tiene un titulo, creamos un formulario en el que usamos label, input, divisor, strong, placeholder, requerimiento, parrafo, contiene un selector y textare -->
+            <h3>Contacto con SONIC</h3>
+            <form action="" method="post">
+                <label for="nombre"><strong>Nombre Completo</strong></label>
+                <input type="text" name="nombre" id="nombre" placeholder="Ingrese su nombre " required>
+
+                <div>
+                    <p>Este campo es obligatorio</p>
+                </div>
+
+                <label for="correo"><strong>Ingrese su correo</strong></label>
+                <input type="email" name="correo" id="correo" placeholder="ejemplo@gmail.com">
+
+                <div>
+                    <p>Por favor ingresar un email valido</p>
+                </div>
+
+                <label for="contraseña"><strong>Ingrese su Contraseña</strong></label>
+                <input type="password" name="contraseña" id="contraseña" placeholder="Ingrese su contraseña" min="8">
+
+                <div>
+                    <p>La contraseña debe tener al menos 8 caracteres</p>
+                </div>
+
+                <label for="telefono"><strong>Ingrese su telefono</strong></label>
+                <input type="text" name="telefono" id="telefono" placeholder="Opcional">
+
+                <div>
+                    <label for="Pais"><strong>Pais</strong></label>
+                </div>
+                <select name="pais" id="pais">Pais
+                    <option value="seleccione">Seleccione un pais</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="EEUU">EEUU</option>
+                    <option value="Alemania">Alemania</option>
+                    <option value="Chile">Chile</option>
+                    <option value="Brasil">Brasil</option>
+                </select>
+
+                <div>
+                    <label for="intereses"><strong>Intereses (opcional)</strong></label>
+                </div>
+                <textarea name="intereses" id="intereses">Cuentanos sobre tu interes...</textarea>
+
+                <div>
+                    <input type="checkbox" name="terminos " id="condiciones">
+
+                </div>
+                <div>
+                    <p><strong>Acepto los terminós y condiciones</strong></p>
+                </div>
+                <div class="contenedor-btn">
+                    <button type="submit" class="btn" id="btn-contacto">Contactar</button>
+                    <button class="btn" id="btn-portafolio">Portafolio</button>
+
+                </div>
+            </form>
+        </section>
+
+    </main>
+</body>
+
+</html>

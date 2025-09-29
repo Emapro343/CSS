@@ -1,0 +1,25 @@
+main {
+    text-align: center;
+    width: 250px;
+    font-family: "EB Garamond", serif;
+    font-weight: 900;
+}
+
+h1 {
+    font-weight: 300;
+}
+
+.contenedor-btn {
+    padding: 2px;
+}
+
+.btn {
+    padding: 5px;
+    border: 5px solid #000;
+    border-radius: 5px;
+    font-weight: 700;
+    background-color: #ff0000;
+    color: aliceblue;
+    padding-top: 7px;
+
+}
